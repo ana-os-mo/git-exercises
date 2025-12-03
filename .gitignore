@@ -1,28 +1,120 @@
-# Gradle
-/.gradle/
-/build
+# Gradle Build System
+.gradle/
+build/
 **/build/
-!gradle-wrapper.jar
-!gradle-wrapper.properties
+gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
 
-# IntelliJ
-/.idea
-*.iml
+# Java/Compiled Classes
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+bin/
 out/
+
+# IDEs
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+*.ideavim
+.ijwc/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+tmp/
+*.tmp
+
+# NetBeans
+nbproject/
+.nb-gradle/
 
 # macOS
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
 
-# Gradle wrapper
-/gradle/wrapper/gradle-wrapper.jar
+# Windows
+Thumbs.db
+Desktop.ini
+.lnk
 
-# Eclipse
-/.classpath
-/.project
-/.settings/
+# Linux
+.directory
 
-# Logs
+# Logs and Output
 *.log
+*.log.*
+logs/
+*.out
 
-# Other
-/.vscode/*
+# OS-specific temp files
+*~
+*.swp
+*.swo
+*.swn
+.#*
+*.orig
+
+# Maven (if used alongside Gradle)
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# SonarQube / Code Coverage
+.sonar/
+.scannerwork/
+coverage/
+*.coverage
+
+# JetBrains
+*.jks
+*.keystore
+
+# Node modules (if you have any JavaScript/Node.js)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python (if applicable)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Secrets and Local Config
+.env
+*.env
+secrets.properties
+application-local.properties
+application-dev.properties
