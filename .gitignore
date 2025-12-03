@@ -1,0 +1,28 @@
+# Gradle
+/.gradle/
+/build
+**/build/
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# IntelliJ
+/.idea
+*.iml
+out/
+
+# macOS
+.DS_Store
+
+# Gradle wrapper
+/gradle/wrapper/gradle-wrapper.jar
+
+# Eclipse
+/.classpath
+/.project
+/.settings/
+
+# Logs
+*.log
+
+# Other
+/.vscode/*
